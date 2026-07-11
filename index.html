@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Swarm Command</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME SCREEN -->
+    <div id="homeScreen">
+
+        <h1 class="gameTitle">
+            SWARM COMMAND
+        </h1>
+
+        <p class="tagline">
+            Control your drone army. Defeat enemy swarms.
+        </p>
+
+        <button id="startBtn">
+            START MISSION
+        </button>
+
+
+        <div class="droneAnimation">
+
+            <div class="drone"></div>
+            <div class="drone"></div>
+            <div class="drone"></div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" style="display:none;">
+
+        <div class="hud">
+
+            <h3>
+                Score:
+                <span id="score">0</span>
+            </h3>
+
+            <h3>
+                Enemies:
+                <span id="enemyCount">0</span>
+            </h3>
+
+        </div>
+
+
+        <canvas id="gameCanvas"></canvas>
+
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
